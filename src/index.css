@@ -1,0 +1,87 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light dark;
+}
+
+@layer base {
+  :root {
+    font-family: "Inter", "Space Grotesk", system-ui, -apple-system,
+      BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+    --background: 220 40% 97%;            /* Bleu très pâle (#F3F8FF) */
+    --foreground: 220 15% 20%;            /* Bleu-gris foncé texte */
+
+    --card: 220 40% 98%;                  /* Carte légèrement bleutée */
+    --card-foreground: 220 15% 20%;
+
+    --popover: 220 40% 98%;
+    --popover-foreground: 220 15% 20%;
+
+    --primary: 221 83% 53%;               /* Bleu accent */
+    --primary-foreground: 210 40% 98%;
+
+    --secondary: 220 30% 95%;             /* Bleu-gris clair */
+    --secondary-foreground: 222 47% 11%;
+
+    --muted: 220 25% 94%;
+    --muted-foreground: 220 10% 40%;
+
+    --accent: 220 30% 95%;
+    --accent-foreground: 222 47% 11%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 220 25% 90%;
+    --input: 220 25% 90%;
+    --ring: 221 83% 53%;
+
+    --chart-1: 210 70% 55%;
+    --chart-2: 180 60% 45%;
+    --chart-3: 45 80% 55%;
+    --chart-4: 260 65% 60%;
+    --chart-5: 340 70% 60%;
+
+    --radius: 0.75rem;
+  }
+  .dark {
+    --background: 240 6% 7%;
+    --foreground: 210 40% 98%;
+    --card: 240 6% 9%;
+    --card-foreground: 210 40% 98%;
+    --popover: 240 5% 12%;
+    --popover-foreground: 210 40% 98%;
+    --primary: 217 91% 60%;
+    --primary-foreground: 222 47% 11%;
+    --secondary: 240 4% 16%;
+    --secondary-foreground: 210 40% 98%;
+    --muted: 240 4% 16%;
+    --muted-foreground: 240 5% 64.9%;
+    --accent: 240 4% 16%;
+    --accent-foreground: 210 40% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 240 4% 26%;
+    --input: 240 4% 26%;
+    --ring: 217 91% 60%;
+    --chart-1: 220 70% 50%;
+    --chart-2: 160 60% 45%;
+    --chart-3: 30 80% 55%;
+    --chart-4: 280 65% 60%;
+    --chart-5: 340 75% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    min-height: 100vh;
+  }
+}
